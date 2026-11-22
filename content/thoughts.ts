@@ -11,6 +11,13 @@ const thoughts: Thought[] = [
   {
     kind: "external",
     category: "technology",
+    title: "Generative AI Decoded | Part 5 of 5",
+    date: "2026-11-22",
+    url: "https://medium.com/@svyas.1870/generative-ai-decoded-part-5-of-5-eedb5d35d564",
+  },
+  {
+    kind: "external",
+    category: "technology",
     title: "Generative AI Decoded | Part 4 of 5",
     date: "2026-11-13",
     url: "https://medium.com/@svyas.1870/generative-ai-decoded-part-4-of-5-f83432d1ab9a",
