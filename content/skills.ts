@@ -10,8 +10,10 @@ export const skillGroups: SkillGroup[] = [
     label: "Languages",
     skills: [
       { name: "Java", icon: "java", themed: true },
+      { name: "Go", icon: "go" },
       { name: "Python", icon: "python", themed: true },
       { name: "JavaScript", icon: "javascript" },
+      { name: "TypeScript", icon: "ts" },
     ],
   },
   {
