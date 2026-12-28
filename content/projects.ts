@@ -26,6 +26,14 @@ export const projects: Project[] = [
     description: "Backend service for a tours and travels booking platform.",
     stack: ["Spring Boot"],
     language: "Java",
+  },
+  {
+    name: "FileSage",
+    repo: "shivam-0718/filesage",
+    description:
+      "Agentic document assistant: upload PDF, DOCX, XLSX or TXT files and ask questions, answered with cited sources by a tool-calling agent.",
+    stack: ["Spring Boot", "LangChain4j", "PostgreSQL", "pgvector", "Docker"],
+    language: "Java",
     inProgress: true,
   },
   {
@@ -65,30 +73,6 @@ export const projects: Project[] = [
     repo: "shivam-0718/EmailConsultation",
     description: "Sends notification and confirmation emails with Spring Boot and Spring Email.",
     stack: ["Spring Boot", "Spring Email"],
-    language: "Java",
-  },
-  {
-    name: "Registration Web App",
-    repo: "shivam-0718/Java_Projects",
-    path: "Java/Servlets/RegistrationWebApp",
-    description: "User registration and login built on the MVC pattern.",
-    stack: ["Servlets", "JSP", "JDBC"],
-    language: "Java",
-  },
-  {
-    name: "ToDoList",
-    repo: "shivam-0718/Java_Projects",
-    path: "Java/JDBC/ToDoList",
-    description: "Console to-do manager doing CRUD against a relational database.",
-    stack: ["JDBC"],
-    language: "Java",
-  },
-  {
-    name: "Task Checker",
-    repo: "shivam-0718/Java_Projects",
-    path: "Java/Hibernate/TaskChecker",
-    description: "Console task manager using Hibernate ORM over MySQL.",
-    stack: ["Hibernate", "MySQL"],
     language: "Java",
   },
 ];
