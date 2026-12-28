@@ -24,11 +24,13 @@ export const experience: Experience[] = [
     period: "Nov 2025 – Present",
     start: "2025-11",
     bullets: [
-      "Develop high-volume, event-driven backend services in Java and Spring Boot for a banking payments platform.",
-      "Own end-to-end feature development for FPS, SWIFT MT103 and cross-border GBP payment flows, from design and implementation through to delivery.",
-      "Design debit/credit processing with accurate reconciliation and exception handling across distributed services.",
-      "Build high-concurrency data persistence and transaction management on DB2 and SQL with Hibernate/JPA.",
-      "Translate business requirements into HLD and feature designs, and back delivered code with JUnit 5 and Karate tests.",
+      "Develop high-volume, event-driven Java and Spring Boot microservices and RESTful APIs for a banking payments platform.",
+      "Responsible for end-to-end delivery of application features built on FPS, SWIFT MT103 and cross-border GBP payment flows.",
+      "Design debit/credit workflows across distributed services with reconciliation and error handling, backed by high-concurrency persistence on DB2 with Hibernate/JPA.",
+      "Created a Claude Code PR-review skill to standardize code review checks, later adopted and extended by another team.",
+      "Deliver software solutions through an AI-assisted SDLC, using Claude Code and Codex to generate, refactor and review code.",
+      "Write automated unit and API tests (JUnit 5, Karate), take part in design and code reviews, and onboard new team members.",
+      "Taking on Go microservice and REST API development for a healthcare platform, extending Java microservices expertise to Go.",
     ],
   },
   {
