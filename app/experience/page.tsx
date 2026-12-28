@@ -43,7 +43,7 @@ export default function ExperiencePage() {
                 <CalendarDays aria-hidden="true" strokeWidth={1.75} className="size-3.5" />
                 {job.period}
               </span>
-              <span className="inline-flex items-center gap-1.5 font-mono text-[0.82rem] text-muted-foreground">
+              <span className="inline-flex items-center gap-1.5 text-[0.82rem] text-muted-foreground">
                 <MapPin aria-hidden="true" strokeWidth={1.75} className="size-3.5" />
                 {job.location}
               </span>
