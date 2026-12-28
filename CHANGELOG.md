@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [v2.2.0] — Unreleased
+
+**Previous:** v2.1.0
+
+### Changed
+
+- **Socials:** Medium replaces X in the navbar, the Menu drawer, structured data (`sameAs`) and `llms*.txt`.
+- **Skills:** Go and TypeScript join the Languages row.
+- **Resume:** the latest version, with its PDF metadata cleared.
+- **Experience:** bullets match the new resume, and the location now uses the body font instead of mono.
+- **Projects:** FileSage added (in progress), Tours & Travels Backend marked completed, and three early Java exercises (Registration Web App, ToDoList, Task Checker) removed.
+
+---
+
 ## [v2.1.0] — 2026-11-20
 
 **Previous:** v2.0.0
