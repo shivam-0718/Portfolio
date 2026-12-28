@@ -4,7 +4,7 @@ import { ImageResponse } from "next/og";
 import sharp from "sharp";
 import { site } from "@/content/site";
 
-// The link-preview card (WhatsApp, LinkedIn, X, Slack…), rendered once at build time.
+// The link-preview card (WhatsApp, LinkedIn, Slack…), rendered once at build time.
 // Served as JPEG: the photo makes a PNG several times larger, and WhatsApp drops big previews.
 export const dynamic = "force-static";
 

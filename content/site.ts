@@ -27,12 +27,12 @@ export const navIcon = (href: string) => navItems.find((item) => item.href === h
 // public/resume.pdf must be the copy WITHOUT the phone number: everything in public/ is downloadable.
 export const resume = { href: "/resume.pdf", fileName: "Shivam-Vyas-Resume.pdf" } as const;
 
-export type SocialName ="LinkedIn" | "GitHub" | "X";
+export type SocialName = "LinkedIn" | "GitHub" | "Medium";
 
 export type Social = { name: SocialName; label: string; href: string };
 
 export const socials: Social[] = [
   { name: "LinkedIn", label: "LinkedIn", href: "https://linkedin.com/in/shivam-vyas-1807" },
   { name: "GitHub", label: "GitHub", href: "https://github.com/shivam-0718" },
-  { name: "X", label: "X / Twitter", href: "https://x.com/s1807v" },
+  { name: "Medium", label: "Medium", href: site.medium },
 ];

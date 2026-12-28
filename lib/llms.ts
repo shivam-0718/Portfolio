@@ -36,7 +36,6 @@ export function buildLlms({ full }: { full: boolean }) {
     "## Profiles",
     "",
     ...socials.map((social) => `- [${social.label}](${social.href})`),
-    `- [Medium](${site.medium})`,
     "",
   ];
 

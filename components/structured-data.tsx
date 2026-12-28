@@ -33,7 +33,7 @@ export function StructuredData() {
           recognizedBy: { "@type": "Organization", name: cert.issuer },
           url: cert.url,
         })),
-        sameAs: [...socials.map((s) => s.href), site.medium],
+        sameAs: socials.map((s) => s.href),
       },
       {
         "@type": "WebSite",
